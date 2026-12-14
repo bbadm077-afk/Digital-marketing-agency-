@@ -1,0 +1,2246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Moments Studio | Digital Birthday Content</title>
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#fbf8f6;
+    color:#343033;
+    line-height:1.6;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* =========================================================
+   VARIABLES
+========================================================= */
+
+:root{
+    --cream:#fbf8f6;
+    --white:#ffffff;
+    --pink:#e8b9c6;
+    --pink-dark:#c98b9d;
+    --lavender:#d9d2e8;
+    --peach:#f1d4c5;
+    --sage:#d9dfd5;
+    --text:#343033;
+    --muted:#777174;
+    --border:#e9e1df;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+
+    background:rgba(251,248,246,.88);
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(220,210,208,.6);
+}
+
+.nav-inner{
+    max-width:1250px;
+    margin:auto;
+
+    height:78px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 35px;
+}
+
+.logo{
+    font-family:Georgia,serif;
+    font-size:1.55rem;
+    letter-spacing:-.5px;
+}
+
+.logo span{
+    color:var(--pink-dark);
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+    list-style:none;
+
+    font-size:.9rem;
+}
+
+.nav-links a{
+    color:#514b4e;
+    transition:.2s;
+}
+
+.nav-links a:hover{
+    color:var(--pink-dark);
+}
+
+.nav-cta{
+    border:1px solid #cda0ae;
+    padding:10px 21px;
+    border-radius:30px;
+
+    font-size:.88rem;
+
+    transition:.25s;
+}
+
+.nav-cta:hover{
+    background:#e8c1cc;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+    min-height:100vh;
+
+    max-width:1250px;
+    margin:auto;
+
+    padding:145px 35px 90px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:70px;
+}
+
+.hero-eyebrow{
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:.72rem;
+    color:#aa7887;
+
+    margin-bottom:22px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-weight:normal;
+
+    font-size:clamp(3rem,5.5vw,5.3rem);
+
+    line-height:1.03;
+
+    letter-spacing:-3px;
+
+    max-width:650px;
+}
+
+.hero h1 em{
+    color:#bd8495;
+    font-style:italic;
+}
+
+.hero-description{
+    color:var(--muted);
+    max-width:560px;
+
+    margin:27px 0;
+
+    font-size:1rem;
+}
+
+.hero-buttons{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    margin-top:30px;
+}
+
+.primary-btn{
+    background:#343033;
+    color:white;
+
+    padding:14px 27px;
+
+    border-radius:30px;
+
+    font-size:.88rem;
+
+    transition:.25s;
+}
+
+.primary-btn:hover{
+    background:#bd8495;
+    transform:translateY(-2px);
+}
+
+.text-btn{
+    color:#5f565a;
+    font-size:.9rem;
+
+    border-bottom:1px solid #9d9296;
+    padding-bottom:3px;
+}
+
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.hero-visual{
+    position:relative;
+    min-height:570px;
+}
+
+.hero-image{
+    position:absolute;
+
+    width:72%;
+    height:470px;
+
+    right:4%;
+    top:35px;
+
+    border-radius:5px;
+
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.15),
+            rgba(255,255,255,0)
+        ),
+        linear-gradient(135deg,#dcbfc7,#eee1dc 55%,#d8d0df);
+
+    box-shadow:0 25px 70px rgba(75,55,62,.15);
+}
+
+
+/* realistic-style editorial composition */
+
+.hero-photo{
+    position:absolute;
+
+    width:78%;
+    height:86%;
+
+    right:10%;
+    top:7%;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 18%,
+            #fff8f4 0 9%,
+            transparent 10%
+        ),
+        linear-gradient(
+            110deg,
+            #e7c7cc 0 35%,
+            #f6e9e3 36% 65%,
+            #d7d0df 66%
+        );
+
+    border-radius:3px;
+
+    overflow:hidden;
+}
+
+.hero-photo::before{
+    content:"";
+
+    position:absolute;
+
+    width:170px;
+    height:170px;
+
+    border-radius:50%;
+
+    background:#c9919f;
+
+    left:50%;
+    top:23%;
+
+    transform:translate(-50%,-50%);
+
+    opacity:.65;
+}
+
+.hero-photo::after{
+    content:"";
+
+    position:absolute;
+
+    width:260px;
+    height:230px;
+
+    background:#fff;
+
+    left:50%;
+    bottom:-45px;
+
+    transform:translateX(-50%);
+
+    border-radius:130px 130px 0 0;
+
+    opacity:.8;
+}
+
+
+/* birthday content card */
+
+.hero-content-card{
+    position:absolute;
+
+    left:0;
+    bottom:5px;
+
+    width:245px;
+
+    padding:24px;
+
+    background:rgba(255,255,255,.94);
+
+    box-shadow:0 20px 45px rgba(60,40,50,.13);
+
+    border-radius:4px;
+
+    z-index:3;
+}
+
+.hero-content-card small{
+    text-transform:uppercase;
+    letter-spacing:2px;
+
+    font-size:.58rem;
+
+    color:#a47a87;
+}
+
+.hero-content-card h3{
+    font-family:Georgia,serif;
+
+    font-size:1.55rem;
+    font-weight:normal;
+
+    margin:9px 0;
+}
+
+.hero-content-card p{
+    color:#777;
+
+    font-size:.78rem;
+}
+
+
+/* decorative label */
+
+.floating-label{
+    position:absolute;
+
+    right:-10px;
+    top:5px;
+
+    padding:13px 17px;
+
+    background:#f5dfd8;
+
+    font-size:.65rem;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+
+    z-index:4;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.intro{
+    background:#fff;
+
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+
+    padding:105px 35px;
+}
+
+.intro-inner{
+    max-width:1000px;
+    margin:auto;
+
+    text-align:center;
+}
+
+.section-label{
+    text-transform:uppercase;
+    letter-spacing:3px;
+
+    color:#ad7d8b;
+
+    font-size:.68rem;
+
+    margin-bottom:17px;
+}
+
+.intro h2{
+    font-family:Georgia,serif;
+    font-size:clamp(2.2rem,4vw,3.6rem);
+    font-weight:normal;
+    line-height:1.15;
+
+    max-width:800px;
+
+    margin:auto;
+}
+
+.intro p{
+    max-width:700px;
+
+    margin:25px auto 0;
+
+    color:var(--muted);
+
+    font-size:.96rem;
+}
+
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.services{
+    max-width:1250px;
+    margin:auto;
+
+    padding:110px 35px;
+}
+
+.section-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+
+    margin-bottom:50px;
+}
+
+.section-header h2{
+    font-family:Georgia,serif;
+    font-weight:normal;
+
+    font-size:clamp(2.3rem,4vw,3.4rem);
+}
+
+.section-header p{
+    max-width:380px;
+
+    color:var(--muted);
+
+    font-size:.9rem;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    border-top:1px solid var(--border);
+    border-left:1px solid var(--border);
+}
+
+.service{
+    padding:38px 32px 42px;
+
+    min-height:255px;
+
+    border-right:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+
+    background:#fff;
+
+    transition:.3s;
+}
+
+.service:hover{
+    background:#f9efef;
+}
+
+.service-number{
+    font-size:.68rem;
+
+    color:#ad7d8b;
+
+    letter-spacing:2px;
+}
+
+.service-icon{
+    font-size:1.6rem;
+
+    margin:24px 0 15px;
+}
+
+.service h3{
+    font-family:Georgia,serif;
+    font-size:1.5rem;
+    font-weight:normal;
+
+    margin-bottom:10px;
+}
+
+.service p{
+    color:var(--muted);
+    font-size:.84rem;
+}
+
+
+/* =========================================================
+   SOCIAL MEDIA SECTION
+========================================================= */
+
+.social-section{
+    background:#f3ecea;
+
+    padding:110px 35px;
+}
+
+.social-inner{
+    max-width:1250px;
+    margin:auto;
+}
+
+.social-layout{
+    display:grid;
+    grid-template-columns: .9fr 1.1fr;
+
+    align-items:center;
+
+    gap:80px;
+}
+
+.social-copy h2{
+    font-family:Georgia,serif;
+    font-size:clamp(2.3rem,4vw,3.6rem);
+    font-weight:normal;
+
+    line-height:1.1;
+}
+
+.social-copy h2 em{
+    color:#b77f8e;
+}
+
+.social-copy p{
+    color:#756d70;
+
+    margin:22px 0;
+
+    max-width:490px;
+}
+
+
+/* PHONE MOCKUPS */
+
+.phone-area{
+    display:flex;
+    justify-content:center;
+    align-items:end;
+
+    gap:24px;
+}
+
+.phone{
+    width:210px;
+    height:410px;
+
+    border:8px solid #2f2c2e;
+
+    border-radius:30px;
+
+    background:white;
+
+    overflow:hidden;
+
+    box-shadow:0 25px 45px rgba(50,40,45,.16);
+
+    position:relative;
+}
+
+.phone.small{
+    transform:translateY(35px) rotate(-5deg) scale(.88);
+}
+
+.phone.right{
+    transform:translateY(25px) rotate(5deg) scale(.9);
+}
+
+
+/* phone top */
+
+.phone-top{
+    height:30px;
+
+    background:#fff;
+
+    position:relative;
+}
+
+.phone-notch{
+    position:absolute;
+
+    width:75px;
+    height:18px;
+
+    background:#2f2c2e;
+
+    left:50%;
+    transform:translateX(-50%);
+
+    border-radius:0 0 12px 12px;
+}
+
+
+/* instagram profile */
+
+.insta-head{
+    display:flex;
+    align-items:center;
+    gap:9px;
+
+    padding:8px 10px;
+
+    font-size:.65rem;
+    font-weight:bold;
+}
+
+.avatar{
+    width:25px;
+    height:25px;
+
+    border-radius:50%;
+
+    background:#d9b6c0;
+}
+
+.post-image{
+    height:225px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #dfbdc5,
+            #f6e4dc,
+            #d8d1e1
+        );
+
+    position:relative;
+}
+
+.post-image::after{
+    content:"BIRTHDAY";
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    font-family:Georgia,serif;
+
+    font-size:1.35rem;
+
+    letter-spacing:2px;
+
+    color:#53474b;
+}
+
+.insta-lines{
+    padding:12px;
+}
+
+.line{
+    width:80%;
+    height:7px;
+
+    border-radius:10px;
+
+    background:#ece6e5;
+
+    margin-bottom:7px;
+}
+
+.line.short{
+    width:55%;
+}
+
+
+/* second phone */
+
+.story-image{
+    height:280px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #cbbfd8,
+            #f0d9dc
+        );
+
+    position:relative;
+}
+
+.story-image::before{
+    content:"THE COUNTDOWN";
+
+    position:absolute;
+
+    top:45%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    color:white;
+
+    font-family:Georgia,serif;
+
+    font-size:1.15rem;
+
+    text-align:center;
+
+    width:100%;
+}
+
+.story-footer{
+    padding:14px;
+
+    font-size:.65rem;
+    color:#777;
+}
+
+
+/* =========================================================
+   PORTFOLIO
+========================================================= */
+
+.portfolio{
+    max-width:1250px;
+    margin:auto;
+
+    padding:110px 35px;
+}
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:1.15fr .85fr .85fr;
+
+    grid-template-rows:260px 260px;
+
+    gap:18px;
+}
+
+.project{
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:3px;
+
+    background:#eee;
+
+    display:flex;
+    align-items:end;
+
+    padding:25px;
+
+    color:white;
+}
+
+.project::before{
+    content:"";
+
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        transparent 40%,
+        rgba(40,30,35,.6)
+    );
+}
+
+.project-content{
+    position:relative;
+    z-index:2;
+}
+
+.project small{
+    text-transform:uppercase;
+    letter-spacing:2px;
+
+    font-size:.6rem;
+}
+
+.project h3{
+    font-family:Georgia,serif;
+    font-size:1.65rem;
+    font-weight:normal;
+
+    margin-top:5px;
+}
+
+
+/* realistic editorial project backgrounds */
+
+.project-one{
+    grid-row:span 2;
+
+    background:
+        linear-gradient(
+            130deg,
+            #d2b4bd,
+            #f2e1dc 50%,
+            #c9bfd6
+        );
+}
+
+.project-two{
+    background:
+        linear-gradient(
+            130deg,
+            #ddd1e5,
+            #f4d8db
+        );
+}
+
+.project-three{
+    background:
+        linear-gradient(
+            130deg,
+            #e6c9bb,
+            #d9d6ca
+        );
+}
+
+.project-four{
+    grid-column:2 / 4;
+
+    background:
+        linear-gradient(
+            130deg,
+            #d5c9d9,
+            #eed8d2
+        );
+}
+
+
+/* abstract photo subjects */
+
+.project-one::after{
+    content:"18";
+
+    position:absolute;
+
+    top:40px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-family:Georgia,serif;
+
+    font-size:9rem;
+
+    color:rgba(255,255,255,.45);
+}
+
+.project-two::after{
+    content:"01";
+
+    position:absolute;
+
+    top:25px;
+    right:30px;
+
+    font-family:Georgia,serif;
+
+    font-size:6rem;
+
+    color:rgba(255,255,255,.35);
+}
+
+.project-three::after{
+    content:"50";
+
+    position:absolute;
+
+    top:25px;
+    left:30px;
+
+    font-family:Georgia,serif;
+
+    font-size:6rem;
+
+    color:rgba(255,255,255,.35);
+}
+
+.project-four::after{
+    content:"CELEBRATE";
+
+    position:absolute;
+
+    top:45px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-family:Georgia,serif;
+
+    font-size:3rem;
+
+    color:rgba(255,255,255,.45);
+
+    letter-spacing:4px;
+}
+
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.process{
+    background:#fff;
+
+    padding:110px 35px;
+}
+
+.process-inner{
+    max-width:1100px;
+    margin:auto;
+}
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    margin-top:55px;
+
+    border-top:1px solid var(--border);
+}
+
+.process-step{
+    padding:32px 22px;
+
+    border-right:1px solid var(--border);
+}
+
+.process-step:last-child{
+    border-right:none;
+}
+
+.step-number{
+    font-family:Georgia,serif;
+
+    font-size:2rem;
+
+    color:#c792a0;
+
+    margin-bottom:20px;
+}
+
+.process-step h3{
+    font-size:1rem;
+
+    margin-bottom:10px;
+}
+
+.process-step p{
+    color:var(--muted);
+
+    font-size:.8rem;
+}
+
+
+/* =========================================================
+   TESTIMONIAL
+========================================================= */
+
+.testimonial{
+    background:#eee7ef;
+
+    padding:110px 35px;
+
+    text-align:center;
+}
+
+.testimonial blockquote{
+    max-width:850px;
+
+    margin:auto;
+
+    font-family:Georgia,serif;
+
+    font-size:clamp(1.8rem,3.5vw,3rem);
+
+    line-height:1.35;
+
+    font-weight:normal;
+}
+
+.testimonial cite{
+    display:block;
+
+    margin-top:25px;
+
+    font-style:normal;
+
+    color:#8b777f;
+
+    font-size:.8rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact{
+    max-width:1250px;
+    margin:auto;
+
+    padding:115px 35px;
+}
+
+.contact-layout{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    gap:100px;
+}
+
+.contact h2{
+    font-family:Georgia,serif;
+
+    font-size:clamp(2.6rem,4vw,4rem);
+
+    font-weight:normal;
+
+    line-height:1.1;
+}
+
+.contact-copy{
+    color:var(--muted);
+
+    margin:25px 0;
+
+    max-width:480px;
+}
+
+.contact-info{
+    margin-top:35px;
+}
+
+.contact-info div{
+    margin:13px 0;
+
+    font-size:.9rem;
+}
+
+.contact-info strong{
+    display:inline-block;
+
+    width:80px;
+}
+
+
+/* form */
+
+.form{
+    background:#fff;
+
+    padding:35px;
+
+    border:1px solid var(--border);
+
+    box-shadow:0 20px 50px rgba(70,50,60,.07);
+}
+
+.form h3{
+    font-family:Georgia,serif;
+
+    font-size:1.6rem;
+
+    font-weight:normal;
+
+    margin-bottom:25px;
+}
+
+.form-group{
+    margin-bottom:17px;
+}
+
+.form label{
+    display:block;
+
+    font-size:.7rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:1.5px;
+
+    color:#83767b;
+
+    margin-bottom:7px;
+}
+
+.form input,
+.form textarea,
+.form select{
+
+    width:100%;
+
+    border:1px solid #ddd3d1;
+
+    background:#fcfaf9;
+
+    padding:13px 14px;
+
+    font-family:inherit;
+
+    outline:none;
+
+    border-radius:2px;
+}
+
+.form textarea{
+    height:110px;
+
+    resize:none;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus{
+    border-color:#c693a1;
+}
+
+.submit-btn{
+    width:100%;
+
+    border:none;
+
+    background:#343033;
+
+    color:white;
+
+    padding:14px;
+
+    cursor:pointer;
+
+    border-radius:2px;
+
+    font-size:.85rem;
+
+    transition:.25s;
+}
+
+.submit-btn:hover{
+    background:#bd8495;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+    background:#302c2e;
+
+    color:#d9d3d4;
+
+    padding:30px 35px;
+}
+
+.footer-inner{
+    max-width:1250px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.footer-logo{
+    font-family:Georgia,serif;
+
+    font-size:1.2rem;
+}
+
+.footer-logo span{
+    color:#d6a0ae;
+}
+
+.footer-copy{
+    font-size:.72rem;
+
+    color:#999093;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:950px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero{
+        grid-template-columns:1fr;
+
+        padding-top:120px;
+    }
+
+    .hero-text{
+        text-align:center;
+    }
+
+    .hero-description{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero-visual{
+        min-height:520px;
+    }
+
+    .service-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .social-layout{
+        grid-template-columns:1fr;
+    }
+
+    .social-copy{
+        text-align:center;
+    }
+
+    .social-copy p{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .portfolio-grid{
+        grid-template-columns:1fr 1fr;
+        grid-template-rows:300px 220px 220px;
+    }
+
+    .project-one{
+        grid-row:span 1;
+    }
+
+    .project-four{
+        grid-column:1 / 3;
+    }
+
+    .process-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .process-step:nth-child(2){
+        border-right:none;
+    }
+
+    .contact-layout{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .nav-inner{
+        padding:0 18px;
+    }
+
+    .nav-cta{
+        padding:8px 15px;
+    }
+
+    .hero{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .hero h1{
+        letter-spacing:-1.5px;
+    }
+
+    .hero-visual{
+        min-height:430px;
+    }
+
+    .hero-image{
+        width:82%;
+        height:380px;
+    }
+
+    .hero-content-card{
+        width:205px;
+        padding:18px;
+    }
+
+    .floating-label{
+        display:none;
+    }
+
+    .section-header{
+        display:block;
+    }
+
+    .section-header p{
+        margin-top:15px;
+    }
+
+    .services,
+    .portfolio,
+    .contact{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .service-grid{
+        grid-template-columns:1fr;
+    }
+
+    .social-section,
+    .intro,
+    .process,
+    .testimonial{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .phone-area{
+        gap:8px;
+    }
+
+    .phone{
+        width:165px;
+        height:330px;
+    }
+
+    .phone.small,
+    .phone.right{
+        transform:scale(.85);
+    }
+
+    .post-image{
+        height:175px;
+    }
+
+    .story-image{
+        height:210px;
+    }
+
+    .portfolio-grid{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .project{
+        min-height:230px;
+    }
+
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .process-step{
+        border-right:none;
+        border-bottom:1px solid var(--border);
+    }
+
+    .footer-inner{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    .form{
+        padding:25px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+NAVIGATION
+===================================================== -->
+
+<nav class="navbar">
+
+<div class="nav-inner">
+
+<a href="#home" class="logo">
+Moments<span>Studio</span>
+</a>
+
+<ul class="nav-links">
+
+<li><a href="#services">Services</a></li>
+<li><a href="#social">Digital Content</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<a href="#contact" class="nav-cta">
+Start a Project
+</a>
+
+</div>
+
+</nav>
+
+
+
+<!-- =====================================================
+HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+<div>
+
+<div class="hero-eyebrow">
+Birthday Digital Content Studio
+</div>
+
+<h1>
+Your birthday,
+<br>
+beautifully <em>digitized.</em>
+</h1>
+
+<p class="hero-description">
+We create thoughtful digital content for birthdays —
+from social media campaigns and reels to invitations,
+countdowns and personalized memory videos.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact" class="primary-btn">
+Plan Your Celebration
+</a>
+
+<a href="#portfolio" class="text-btn">
+Explore our work →
+</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-visual">
+
+<div class="hero-image">
+
+<div class="hero-photo"></div>
+
+</div>
+
+<div class="floating-label">
+Creative • Personal • Digital
+</div>
+
+<div class="hero-content-card">
+
+<small>Featured Story</small>
+
+<h3>
+A Birthday Worth Remembering
+</h3>
+
+<p>
+Personalized visual storytelling created
+around the people, memories and moments
+that make every birthday unique.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+INTRO
+===================================================== -->
+
+<section class="intro">
+
+<div class="intro-inner">
+
+<div class="section-label">
+What we do
+</div>
+
+<h2>
+We turn birthday celebrations into
+beautiful digital experiences.
+</h2>
+
+<p>
+A birthday doesn't have to live only in photographs.
+We create content that lets you celebrate before the
+day, share the moment while it happens, and preserve
+the memories long after the candles are gone.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+SERVICES
+===================================================== -->
+
+<section class="services" id="services">
+
+<div class="section-header">
+
+<div>
+
+<div class="section-label">
+Our services
+</div>
+
+<h2>
+Designed around<br>
+your celebration.
+</h2>
+
+</div>
+
+<p>
+From one beautifully designed post to a complete
+birthday content campaign, every project is tailored
+to the person and the occasion.
+</p>
+
+</div>
+
+
+<div class="service-grid">
+
+
+<div class="service">
+
+<div class="service-number">01 / 06</div>
+
+<div class="service-icon">✦</div>
+
+<h3>Birthday Campaigns</h3>
+
+<p>
+A complete digital campaign built around the
+birthday theme, story and personality.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">02 / 06</div>
+
+<div class="service-icon">◌</div>
+
+<h3>Instagram Content</h3>
+
+<p>
+Curated posts, carousels and stories designed
+to make the celebration stand out online.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">03 / 06</div>
+
+<div class="service-icon">▶</div>
+
+<h3>Birthday Reels</h3>
+
+<p>
+Short-form videos combining photographs,
+music, typography and transitions.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">04 / 06</div>
+
+<div class="service-icon">◇</div>
+
+<h3>Digital Invitations</h3>
+
+<p>
+Elegant digital invitations created around
+your chosen theme and celebration details.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">05 / 06</div>
+
+<div class="service-icon">○</div>
+
+<h3>Countdown Stories</h3>
+
+<p>
+A sequence of social stories that builds
+anticipation in the days before the birthday.
+</p>
+
+</div>
+
+
+<div class="service">
+
+<div class="service-number">06 / 06</div>
+
+<div class="service-icon">♡</div>
+
+<h3>Memory Videos</h3>
+
+<p>
+A refined visual collection of photographs,
+messages and memories from the celebration.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+SOCIAL MEDIA
+===================================================== -->
+
+<section class="social-section" id="social">
+
+<div class="social-inner">
+
+<div class="social-layout">
+
+
+<div class="social-copy">
+
+<div class="section-label">
+Social media storytelling
+</div>
+
+<h2>
+Make their birthday
+look as special as
+it <em>feels.</em>
+</h2>
+
+<p>
+We create social-first birthday content that feels
+personal rather than generic. Every visual is designed
+to fit the celebration's personality while maintaining
+a polished, cohesive look across the feed.
+</p>
+
+<a href="#contact" class="text-btn">
+Create a social campaign →
+</a>
+
+</div>
+
+
+<div class="phone-area">
+
+
+<!-- PHONE 1 -->
+
+<div class="phone small">
+
+<div class="phone-top">
+<div class="phone-notch"></div>
+</div>
+
+<div class="insta-head">
+
+<div class="avatar"></div>
+
+<span>moments.studio</span>
+
+</div>
+
+<div class="post-image"></div>
+
+<div class="insta-lines">
+
+<div class="line"></div>
+<div class="line short"></div>
+<div class="line"></div>
+
+</div>
+
+</div>
+
+
+<!-- PHONE 2 -->
+
+<div class="phone">
+
+<div class="phone-top">
+<div class="phone-notch"></div>
+</div>
+
+<div class="insta-head">
+
+<div class="avatar"></div>
+
+<span>birthday story</span>
+
+</div>
+
+<div class="story-image"></div>
+
+<div class="story-footer">
+3 days to go · Let's celebrate ✦
+</div>
+
+</div>
+
+
+<!-- PHONE 3 -->
+
+<div class="phone right">
+
+<div class="phone-top">
+<div class="phone-notch"></div>
+</div>
+
+<div class="insta-head">
+
+<div class="avatar"></div>
+
+<span>celebration</span>
+
+</div>
+
+<div class="post-image"></div>
+
+<div class="insta-lines">
+
+<div class="line"></div>
+<div class="line short"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+PORTFOLIO
+===================================================== -->
+
+<section class="portfolio" id="portfolio">
+
+<div class="section-header">
+
+<div>
+
+<div class="section-label">
+Selected work
+</div>
+
+<h2>
+Celebrations we've<br>
+helped tell.
+</h2>
+
+</div>
+
+<p>
+A selection of birthday concepts created for
+different personalities, ages and milestones.
+</p>
+
+</div>
+
+
+<div class="portfolio-grid">
+
+
+<div class="project project-one">
+
+<div class="project-content">
+
+<small>Birthday campaign</small>
+
+<h3>Sweet Eighteen</h3>
+
+</div>
+
+</div>
+
+
+<div class="project project-two">
+
+<div class="project-content">
+
+<small>Digital invitation</small>
+
+<h3>Before the Party</h3>
+
+</div>
+
+</div>
+
+
+<div class="project project-three">
+
+<div class="project-content">
+
+<small>Milestone birthday</small>
+
+<h3>Fifty & Fabulous</h3>
+
+</div>
+
+</div>
+
+
+<div class="project project-four">
+
+<div class="project-content">
+
+<small>Social media series</small>
+
+<h3>The Birthday Edit</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+PROCESS
+===================================================== -->
+
+<section class="process" id="process">
+
+<div class="process-inner">
+
+<div class="section-header">
+
+<div>
+
+<div class="section-label">
+Our process
+</div>
+
+<h2>
+Simple from<br>
+start to finish.
+</h2>
+
+</div>
+
+<p>
+You bring the story. We take care of turning
+it into beautiful digital content.
+</p>
+
+</div>
+
+
+<div class="process-grid">
+
+
+<div class="process-step">
+
+<div class="step-number">01</div>
+
+<h3>Tell us your story</h3>
+
+<p>
+Share the birthday details, personality,
+theme, photographs and what you have in mind.
+</p>
+
+</div>
+
+
+<div class="process-step">
+
+<div class="step-number">02</div>
+
+<h3>We develop the concept</h3>
+
+<p>
+We create a visual direction, mood and content
+plan around your celebration.
+</p>
+
+</div>
+
+
+<div class="process-step">
+
+<div class="step-number">03</div>
+
+<h3>We create</h3>
+
+<p>
+Our team designs the posts, stories, reels,
+invitations or campaign assets.
+</p>
+
+</div>
+
+
+<div class="process-step">
+
+<div class="step-number">04</div>
+
+<h3>You celebrate</h3>
+
+<p>
+Your finished content is ready to share,
+post and turn into memories.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+TESTIMONIAL
+===================================================== -->
+
+<section class="testimonial">
+
+<div class="section-label">
+Client note
+</div>
+
+<blockquote>
+“Every little detail felt like it was made
+specifically for her. The birthday campaign
+made the whole celebration feel even more special.”
+</blockquote>
+
+<cite>
+— Priya · Birthday Campaign
+</cite>
+
+</section>
+
+
+
+<!-- =====================================================
+CONTACT
+===================================================== -->
+
+<section class="contact" id="contact">
+
+<div class="contact-layout">
+
+
+<div>
+
+<div class="section-label">
+Let's work together
+</div>
+
+<h2>
+Have a birthday
+coming up?
+</h2>
+
+<p class="contact-copy">
+Tell us about the celebration and what you'd like
+to create. We'll come back with ideas for your
+digital birthday experience.
+</p>
+
+
+<div class="contact-info">
+
+<div>
+<strong>Email</strong>
+hello@momentsstudio.in
+</div>
+
+<div>
+<strong>Phone</strong>
++91 98765 43210
+</div>
+
+<div>
+<strong>Instagram</strong>
+@momentsstudio
+</div>
+
+<div>
+<strong>Hours</strong>
+Mon — Sat · 10 AM — 6 PM
+</div>
+
+</div>
+
+</div>
+
+
+<form class="form" onsubmit="sendMessage(event)">
+
+<h3>
+Start your project
+</h3>
+
+
+<div class="form-group">
+
+<label>Name</label>
+
+<input
+type="text"
+placeholder="Your name"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Email</label>
+
+<input
+type="email"
+placeholder="Your email"
+required>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Birthday Type</label>
+
+<select required>
+
+<option value="">
+Select an option
+</option>
+
+<option>
+Personal Birthday
+</option>
+
+<option>
+Milestone Birthday
+</option>
+
+<option>
+Kids Birthday
+</option>
+
+<option>
+Surprise Birthday
+</option>
+
+<option>
+Other
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>Tell us about it</label>
+
+<textarea
+placeholder="Tell us about the birthday, theme, date and the content you need..."
+required></textarea>
+
+</div>
+
+
+<button
+class="submit-btn"
+type="submit">
+
+Send Inquiry →
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================================
+FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="footer-inner">
+
+<div class="footer-logo">
+Moments<span>Studio</span>
+</div>
+
+<div class="footer-copy">
+© 2026 Moments Studio · Digital birthday content
+</div>
+
+</div>
+
+</footer>
+
+
+
+<script>
+
+function sendMessage(event){
+
+event.preventDefault();
+
+alert(
+"Thank you for reaching out! ✦ Your birthday project inquiry has been received."
+);
+
+event.target.reset();
+
+}
+
+
+/* navbar subtle shadow */
+
+window.addEventListener("scroll",()=>{
+
+const nav=document.querySelector(".navbar");
+
+if(window.scrollY>30){
+
+nav.style.boxShadow="0 8px 30px rgba(60,45,50,.07)";
+
+}else{
+
+nav.style.boxShadow="none";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
